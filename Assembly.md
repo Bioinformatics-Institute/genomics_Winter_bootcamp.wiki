@@ -39,7 +39,7 @@ File layout options for paired reads (only for fasta and fastq formats):
 	-interleaved	: File contains paired reads interleaved in the one file (default)
 	-separate	: Read 2 separate files for paired reads
 ```
-__How velveth expects input files to be presented__
+How velveth expects input files to be presented. 
 ```
 Read type options:
 	-short	-shortPaired
