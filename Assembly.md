@@ -1,16 +1,55 @@
 # Genome assembly using de-bruijn graph-based assemblers
 
-In this tutorial we will assemble the _V.pirina_ contig using Velvet and ABySS.
+In this tutorial we will assemble the _V.pirina_ contig using Velvet. Velvet is an example of an assembler that is designed to deal with the problem of assembling large numbers of short reads.
 
-Let's examine the help text for ABySS.
+[Here}(https://en.wikipedia.org/wiki/Velvet_assembler) is an excellent description of Velvet, and the de-bruijn graph that underpins the assembler.Let's discuss the theory of genome assembly briefly.
+
+---
+
+Let's examine the help text for velvet.
+Velvet consists of two subprograms, `velveth` and `velvetg`. 
 
 ```
-abyss-pe help
-# Actually not that helpful, try
-man abyss-pe
+velveth
+
+velvetg
 ```
+As we saw before, velveth is basically a preparation step to get the data ready for velvetg.
+With the obvious usefulness of PacBio or Illumina long read technology, it's good to highlight where we would fit this data into this process.
 
+When running velveth, there are a number of switches and options, including:
 
+```
+directory: directory name for output files
+```
+Fairly self explanatory.
+```
+hash_length: EITHER an odd integer (if even, it will be decremented) <= 55 (if above, will be reduced)
+           : OR: m,M,s where m and M are odd integers (if not, they will be decremented) with m < M <= 55 (if above, will be reduced) and s is a step (even number). Velvet will then hash from k=m to k=M with a step of s
+```
+This one takes a bit of explaining. The hash length is the size of the k-mer that the reads are broken down into before k-mer counting. So, it is a critical parameter. You can set a single number (not an even number) or, you can set a range of numbers (between m and M) to try, and velveth output for them all. We will only set a single number due to time restrictions.
+```
+filename: path to sequence file or - for standard input
+
+File format options:
+	-fasta	-fastq	-raw	-fasta.gz	-fastq.gz	-raw.gz	-sam	-bam	-fmtAuto
+	(Note: -fmtAuto will detect fasta or fastq, and will try the following programs for decompression : gunzip, pbunzip2, bunzip2
+
+File layout options for paired reads (only for fasta and fastq formats):
+	-interleaved	: File contains paired reads interleaved in the one file (default)
+	-separate	: Read 2 separate files for paired reads
+```
+__How velveth expects input files to be presented__
+```
+Read type options:
+	-short	-shortPaired
+	...
+	-short9	-shortPaired9
+	-short10	-shortPaired10
+	-long	-longPaired
+	-reference
+```
+Possible library type. When using PacBio or Illumina long reads, they could be included as a `-long` library. However, in many cases long reads are assembled into contigs as part of the service. Assembled reads could be included as a `-reference` library, but this depends on the genome and the completeness of the long read assembly, and would need to be carefully assessed.
 
 ```
 velveth # Call the program velveth \
