@@ -55,7 +55,7 @@ OPTION 1: Run augustus by running:
 cd $DNAWORKING
 bash $DNASCRIPTS/Annotation.sh
 ```
-OPTION 1: Run augustus by entering:
+OPTION 2: Run augustus by entering:
 ```
 ## Using the gene prediction program augustus
 mkdir -p annotation;
