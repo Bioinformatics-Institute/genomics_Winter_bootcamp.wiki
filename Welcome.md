@@ -6,6 +6,8 @@ Today we will follow a workflow that is shown in the Table of Contents at the bo
 
 We will assemble a small genome _de_ _novo_, assess the quality of the assembly, run gene predictions on the assembly, and visualise the assembly, the raw reads it was derived from, and the gene predictions.
 
+Slides that are used in the workshop are [here](https://github.com/Bioinformatics-Institute/genomics_Winter_bootcamp/tree/master/slides)
+
 However, we need to do two things: [Setup](#Setup) the virtual machine, and (optionally) go through [Command-line Bootcamp](#Command-line Bootcamp)
 
 # Setup
