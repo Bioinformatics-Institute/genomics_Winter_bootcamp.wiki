@@ -36,3 +36,16 @@ SolexaQA++ lengthsort $DNAWORKING/trimmed/${var}_L.fastq.trimmed.gz $DNAWORKING/
 done
 
 ```
+
+Let's examine the outputs.
+
+```
+gnome-open trimmed
+```
+We can see that dynamictrim keeps the files compressed (useful). We also see some histograms of the length distribution before and after trimming, and some stats on the number of nucleotides at each position that passed (the `.segments` files).
+
+```
+gnome-open lengthsorted
+
+```
+
