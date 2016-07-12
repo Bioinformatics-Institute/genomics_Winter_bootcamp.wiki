@@ -18,7 +18,7 @@ OPTION 2: run preprocessing by entering the following commands.
 
 Note that this set of commands includes a loop, to iterate over 3 sets of paired reads when running SolexaQA++ lengthsort.
 ```
-## Analyse all fastq files using SolexaQA++ analysis, and put results in a separate directory called "analysis"
+## Preprocess all fastq files using SolexaQA++, and put results in a separate directories
 # Change to working directory
 cd $DNAWORKING
 # Makes the output directory
