@@ -79,6 +79,23 @@ assembly #  velvetg expects the output of velveth to be in this directory \
 -cov_cutoff auto # velvet will set a coverage cutoff \;
 
 ```
+Let's examine the outputs. 
+```
+ls assembly
+```
+```
+contigs.fa  Graph2  LastGraph  Log  PreGraph  Roadmaps  Sequences  stats.txt```
+```
+`contigs.fa` is your new assembly. To get some basic statistics on the assembly, enter:
+```
+cat assembly/Log
+```
+These reads are derived from a ~700,000bp assembled contig. 
+-Have we successfully reassembled it, or partially reassembled? `34 nodes`
+-What is the size of the largest contig? `max 387863`
+-What is the n50 statistic for this assembly, and why is the n50 statistic a bit silly for this assembly?
+
+---
 OPTIONAL: How to include long-read data in an ABySS assembly
 
 Abyss is installed, and running
