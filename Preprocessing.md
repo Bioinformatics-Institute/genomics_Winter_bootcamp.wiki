@@ -1,24 +1,23 @@
 ```
+#!/bin/bash
+
 ## Script to preprocess files before genome assembly
 
-## Trimming by PHRED quality score
+## Analyse all fastq files using SolexaQA++ analysis, and put results in a separate directory called "analysis"
+# Change to working directory
+cd $DNAWORKING
 # Makes the output directory
-mkdir -p trimmed;
+mkdir -p $DNAWORKING/trimmed;
 
-# Runs SolexaQA++ dynamictrim and puts outputs in the trimmed directory
-SolexaQA++ dynamictrim raw/*.fastq.gz -d trimmed;
+# Runs SolexaQA++ analysis and puts outputs in the analysis directory
+SolexaQA++ dynamictrim $DNARAW/*.fastq.gz -d $DNAWORKING/trimmed;
 
-## Sort into properly paired reads above 25bp
-# Makes the output directory
-mkdir -p lengthsorted;
-# We will use a loop to iterate over 3 pairs of reads,
-# since SolexaQA++ lengthsort requires both paired reads as input
+mkdir -p $DNAWORKING/lengthsorted;
 
 for var in PE310 MP2000 MP5000; do
 
-SolexaQA++ lengthsort trimmed/${var}_L.fastq.trimmed.gz trimmed/${var}_R.fastq.trimmed.gz -d lengthsorted;
+SolexaQA++ lengthsort $DNAWORKING/trimmed/${var}_L.fastq.trimmed.gz $DNAWORKING/trimmed/${var}_R.fastq.trimmed.gz -d $DNAWORKING/lengthsorted;
 
 done
-
 
 ```
