@@ -20,6 +20,20 @@ A new window will open; this is your new virtual machine starting up. There may 
 
 You're ready!
 
+# Some notes on your environment
+
+You're in a heavily modified version of Ubuntu 16.04 LTS. A lot of pre-installation has been done, as the focus of this workshop is not installation. The system is set up to mimic the kind of high-performance computing environment you would tend to do this work on. There are a number of preset variables.
+```
+$DNAWORKING # Your working directory on the desktop
+$DNASCRIPTS # Where scripts are kept.. don't modify or go here!
+$DNARAW # Where raw data is kept.. don't modify or go here!
+```
+All work in this workshop will take place in `$DNAWORKING`. If you ever get lost, you should always be in `$DNAWORKING`, and can get back by entering:
+```
+cd $DNAWORKING
+```
+
+
 # Command-line Bootcamp
 
 **Adapted by : Jason Walker, McDonnell Genome Institute**<br>
