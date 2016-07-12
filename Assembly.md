@@ -1,6 +1,15 @@
 # Genome assembly using de-bruijn graph-based assemblers
 
-In this tutorial we will assemble the _V.pirina_ contig using Velvet and ABySS
+In this tutorial we will assemble the _V.pirina_ contig using Velvet and ABySS.
+
+Let's examine the help text for ABySS.
+
+```
+abyss-pe help
+# Actually not that helpful, try
+man abyss-pe
+```
+
 
 
 ```
