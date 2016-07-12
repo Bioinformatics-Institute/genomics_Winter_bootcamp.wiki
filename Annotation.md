@@ -56,7 +56,7 @@ OPTION 1: Run augustus by entering:
 ## Using the gene prediction program augustus
 mkdir -p annotation;
 
-augustus # Call the augustus program\
+augustus # Call the augustus program \
 --strand=both # Predict genes on both strands \
 --genemodel=complete # Predict only genes with a start and stop codon \
 --alternatives-from-sampling=true # Predict alternative isoforms based on probabilistic sampling \
