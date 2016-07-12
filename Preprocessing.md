@@ -1,8 +1,18 @@
+Let's get our raw reads ready to be used in a genome assembly. We will trim on the basis of quality (PHRED) scores, and remove very short reads and unpaired reads. 
+This is done in two steps, running subprograms of `SolexaQA++` called `dynamictrim` and `lengthsort`. 
+`dynamictrim` identifies the largest _contiguous_ section of the read where all nucleotides in the section are above a quality threshold (that you define). 
+---
+OPTION 1: run preprocessing by running:
 ```
-#!/bin/bash
+cd $DNAWORKING
+bash $DNASCRIPTS/Preprocessing.sh
+```
 
-## Script to preprocess files before genome assembly
+---
+OPTION 2: run preprocessing by entering the following commands.
 
+Note that this set of commands includes a loop, to iterate over 3 sets of paired reads when running SolexaQA++ lengthsort.
+```
 ## Analyse all fastq files using SolexaQA++ analysis, and put results in a separate directory called "analysis"
 # Change to working directory
 cd $DNAWORKING
