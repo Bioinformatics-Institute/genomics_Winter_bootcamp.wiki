@@ -70,3 +70,9 @@ samtools merge $DNAWORKING/mapping/merged.bam $DNAWORKING/mapping/PE310.bam $DNA
 ```
 reapr pipeline assembly/contigs.fa mapping/merged.bam  $DNAWORKING/reapr
 ```
+
+Let's examine the outputs of REAPR.
+
+```
+gnome-open reapr
+```
