@@ -2,7 +2,7 @@
 
 In this tutorial we will assemble the _V.pirina_ contig using Velvet. Velvet is an example of an assembler that is designed to deal with the problem of assembling large numbers of short reads.
 
-[Here}(https://en.wikipedia.org/wiki/Velvet_assembler) is an excellent description of Velvet, and the de-bruijn graph that underpins the assembler.Let's discuss the theory of genome assembly briefly.
+[Here](https://en.wikipedia.org/wiki/Velvet_assembler) is an excellent description of Velvet, and the de-bruijn graph that underpins the assembler.Let's discuss the theory of genome assembly briefly.
 
 ---
 
