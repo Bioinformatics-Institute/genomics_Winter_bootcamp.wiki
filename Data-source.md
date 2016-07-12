@@ -1,6 +1,6 @@
 We are using data from the assembly of _Venturia_ _pirina_, a fungal pathogen of Pear.
 
-[Apple scab](https://github.com/Bioinformatics-Institute/genomics_WBC/blob/master/pics/scab.jpeg)
+![Apple scab](https://github.com/Bioinformatics-Institute/genomics_WBC/blob/master/pics/scab.jpeg)
 
 The assembly was done by me and Dr. Kim Plummer at La Trobe University.
 
