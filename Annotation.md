@@ -82,12 +82,9 @@ We can see a lot of commented (#) lines, which are not part of the gff format an
 Uncommented lines, like:
 
 ```
-NODE_1_length_63490_cov_42.979225       AUGUSTUS        gene    1066    3517    
-0.26    -       .       ID=g1
-NODE_1_length_63490_cov_42.979225       AUGUSTUS        transcript      1066    
-3517    0.26    -       .       ID=g1.t1;Parent=g1
-NODE_1_length_63490_cov_42.979225       AUGUSTUS        stop_codon      1066    
-1068    .       -       0       Parent=g1.t1
+NODE_1_length_63490_cov_42.979225       AUGUSTUS        gene    1066    3517    0.26    -       .       ID=g1
+NODE_1_length_63490_cov_42.979225       AUGUSTUS        transcript      1066    3517    0.26    -       .    ID=g1.t1;Parent=g1
+NODE_1_length_63490_cov_42.979225       AUGUSTUS        stop_codon      1066    1068    .       -       0       Parent=g1.t1
 NODE_1_length_63490_cov_42.979225       AUGUSTUS        intron  1503    1557    0.41    -       .       Parent=g1.t1
 NODE_1_length_63490_cov_42.979225       AUGUSTUS        CDS     1066    1502    0.45    -       2       ID=g1.t1.cds;Parent=g1.t1
 NODE_1_length_63490_cov_42.979225       AUGUSTUS        CDS     1558    3517    0.29    -       0       ID=g1.t1.cds;Parent=g1.t1
