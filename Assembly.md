@@ -1,3 +1,8 @@
+# Genome assembly using de-bruijn graph-based assemblers
+
+In this tutorial we will assemble the _V.pirina_ contig using Velvet and ABySS
+
+
 ```
 velveth # Call the program velveth \
 assembly # output to a directory called assembly \
