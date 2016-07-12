@@ -10,6 +10,12 @@ However, we need to do two things: [Setup](#Setup) the virtual machine, and (opt
 
 # Setup
 
+You will need to install [Oracle VirtualBox](https://www.virtualbox.org/) for your system. If you have not already done this, please do so now. 
+
+You will be given a file called `WBC.ova`. Double-clicking on this file will open VirtualBox and ask some questions about the parameters of the virtual computer you are setting up. This defines how much of your base OS RAM and how many CPUs can can be used by the virtual machine, among other things. Accept the defaults, or if you know your computer has a lot of memory or many CPUs, you can allocate more memory or CPUS. You will then see a new VM in VirtualBox called WBC (powered off for now). Select WBC and press Start.
+
+A new window will open; this is your new virtual machine starting up. There may be some popups about mouse integration and keyboard keys, you can remove these. You'll then see a login screen; please login. You should see a desktop with two folders, genomics_working and transcriptomics_working. You're ready!
+
 # Command-line Bootcamp
 
 **Adapted by : Jason Walker, McDonnell Genome Institute**<br>
