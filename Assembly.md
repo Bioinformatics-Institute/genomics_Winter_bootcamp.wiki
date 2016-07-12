@@ -79,3 +79,21 @@ assembly #  velvetg expects the output of velveth to be in this directory \
 -cov_cutoff auto # velvet will set a coverage cutoff \;
 
 ```
+# OPTIONAL EXTls to include long-read data in an ABySS assembly
+
+Abyss is installed, and running
+```
+abyss-pe
+```
+or, more usefully
+```
+man abyss-pe
+```
+..allows us to read the manual.
+
+abyss-pe is run in the following way:
+
+```
+# abyss-pe k=64 name=vpirina lib='pe1' pe1='L.fastq R.fastq' 
+```
+We can see abyss-pe allows us to specify the `long` library type as well as `pe` and `mp`. 
