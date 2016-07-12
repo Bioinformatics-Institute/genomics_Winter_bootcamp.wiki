@@ -1,6 +1,11 @@
 Let's get our raw reads ready to be used in a genome assembly. We will trim on the basis of quality (PHRED) scores, and remove very short reads and unpaired reads. 
 This is done in two steps, running subprograms of `SolexaQA++` called `dynamictrim` and `lengthsort`. 
 `dynamictrim` identifies the largest _contiguous_ section of the read where all nucleotides in the section are above a quality threshold (that you define). 
+
+So, if you have a 100bp read with a 75bp region that passes the quality threshold, and another 10bp region that also passes the quality threshold, then only the 75bp region would be retained.
+`lengthsort` removes reads below a quality threshold you define (we will leave it at the default 25bp) and removes (actually, sorts into another file) unpaired reads.
+
+
 ---
 OPTION 1: run preprocessing by running:
 ```
