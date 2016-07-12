@@ -1,3 +1,13 @@
+Let's assess the quality of our sequencing data. We will use two common assessment programs, [SolexaQA++](http://solexaqa.sourceforge.net/) and [fastqc](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/).
+
+---
+OPTIONAL: run the SolexaQA++ analysis by running:
+
+```
+bash $DNASCRIPTS/Assessment.sh
+
+```
+
 ```
 ## Script to preprocess files before genome assembly
 
