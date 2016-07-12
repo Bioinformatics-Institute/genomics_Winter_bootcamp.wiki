@@ -4,7 +4,7 @@ Augustus can predict genes and alternative isoforms on the basis of a set of par
 
 However, you can use parameter files from a related species; for example, the Augustus website states 
 
-    Note that for closely related species usually only one version is necessary. For example, the human version is good for all mammals
+-Note that for closely related species usually only one version is necessary. For example, the human version is good for all mammals-
 
 We will use parameter files from a species of fungus.
 
