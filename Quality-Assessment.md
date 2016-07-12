@@ -1,5 +1,20 @@
 Let's assess the quality of our sequencing data. We will use two common assessment programs, [SolexaQA++](http://solexaqa.sourceforge.net/) and [fastqc](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/).
 
+To obtain help on the program and a list of options on the command-line, enter:
+```
+# SolexaQA++ and subprograms help
+SolexaQA++
+
+SolexaQA++ analysis
+
+SolexaQA++ dynamictrim
+
+SolexaQA++ lengthsort
+
+# Fastqc help
+fastq --help
+
+```
 ---
 OPTION 1: run the SolexaQA++ analysis by running:
 
