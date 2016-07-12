@@ -1,6 +1,6 @@
 We are using data from the assembly of _Venturia_ _pirina_, a fungal pathogen of Pear.
 
-![Apple scab](https://github.com/Bioinformatics-Institute/genomics_WBC/blob/master/pics/scab.jpeg)
+![Apple scab](https://github.com/Bioinformatics-Institute/genomics_Winter_bootcamp/blob/master/pics/scab.jpeg)
 
 The assembly was done by me and Dr. Kim Plummer at La Trobe University.
 
@@ -55,18 +55,18 @@ MP2000_R.fastq.gz  MP5000_R.fastq.gz  PE310_R.fastq.gz
 When this data was sequenced, we took the reads and mapped them back to the genome, to observe how many paired-end and mate-pair reads were mapping the expected distance apart.
 For the paired-end reads, everything was OK.
 
-![Apple scab](https://github.com/Bioinformatics-Institute/genomics_WBC/blob/master/pics/PE310.png)
+![Apple scab](https://github.com/Bioinformatics-Institute/genomics_Winter_bootcamp/blob/master/pics/PE310.png)
 
 We can see that most reads are mapping approx 300bp apart, although there is a distribution. No problem.
 
 However for the mate-paired libraries, we would expect most reads to map approximately 2000 and 5000 bp apart (respectively).
 This is not what we saw:
 
-![Apple scab](https://github.com/Bioinformatics-Institute/genomics_WBC/blob/master/pics/MP2000.png)
+![Apple scab](https://github.com/Bioinformatics-Institute/genomics_Winter_bootcamp/blob/master/pics/MP2000.png)
 
 The 2000bp MP library does have many reads that are OK, but many that are not.
 
-![Apple scab](https://github.com/Bioinformatics-Institute/genomics_WBC/blob/master/pics/MP5000.png)
+![Apple scab](https://github.com/Bioinformatics-Institute/genomics_Winter_bootcamp/blob/master/pics/MP5000.png)
 
 The 5000bp MP library has almost no reads mapping at 5000bp apart, a few mapping at approx 3400bp apart, but most reads are mapping as singletons or acting like paired-end reads.
 
