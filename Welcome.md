@@ -6,7 +6,7 @@ Today we will follow a workflow that is shown in the Table of Contents at the bo
 
 We will assemble a small genome _de_ _novo_, assess the quality of the assembly, run gene predictions on the assembly, and visualise the assembly, the raw reads it was derived from, and the gene predictions.
 
-However, we need to do two things: [Setup] the virtual machine, and (optionally) go through [Command-line Bootcamp].
+However, we need to do two things: [Setup](#Setup) the virtual machine, and (optionally) go through [Command-line Bootcamp](#Command-line Bootcamp)
 
 # Setup
 
