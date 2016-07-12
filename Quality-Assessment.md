@@ -7,6 +7,7 @@ OPTION 1: run the SolexaQA++ analysis by running:
 cd $DNAWORKING
 bash $DNASCRIPTS/Analysis.sh
 ```
+
 This will run a script that analyses all our FASTQ files, puts the outputs in $DNAWORKING/analysis, and opens a window to look at the files.
 ---
 OPTION 2: Run the SolexaQA++ by entering the following commands:
