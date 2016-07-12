@@ -1,5 +1,14 @@
-Welcome to the genomics_WBC wiki!
+### Welcome to the Genome assembly, annotation & visualisation 
 
+***
+
+Today we will follow a workflow that is shown in the Table of Contents at the bottom of the page.
+
+We will assemble a small genome _de_ _novo_, assess the quality of the assembly, run gene predictions on the assembly, and visualise the assembly, the raw reads it was derived from, and the gene predictions.
+
+However, we need to do two things: [Setup] the virtual machine, and (optionally) go through [Command-line Bootcamp].
+
+# Setup
 
 # Command-line Bootcamp
 
