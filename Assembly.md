@@ -79,7 +79,7 @@ assembly #  velvetg expects the output of velveth to be in this directory \
 -cov_cutoff auto # velvet will set a coverage cutoff \;
 
 ```
-# OPTIONAL EXTls to include long-read data in an ABySS assembly
+OPTIONAL: How to include long-read data in an ABySS assembly
 
 Abyss is installed, and running
 ```
