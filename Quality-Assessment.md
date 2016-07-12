@@ -5,7 +5,7 @@ OPTIONAL: run the SolexaQA++ analysis by running:
 
 ```
 cd $DNAWORKING
-bash $DNASCRIPTS/Assessment.sh
+bash $DNASCRIPTS/Analysis.sh
 ```
 
 ```
