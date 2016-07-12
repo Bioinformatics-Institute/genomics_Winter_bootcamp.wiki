@@ -29,7 +29,30 @@ HS08198	AGRIPPA	intron	2000	2000	0	+	.	group=ref|NP_000597.1;source=E
 HS08198	AGRIPPA	ass	757	757	1.4e-52	+	.	group=ref|NP_000597.1;source=E```
 
 ```
-## Script to annotate our new genome with gene predictions
+OK, let's run augustus. Let's examine the options we will run before running:
+
+```
+#--strand=both # Predict genes on both strands \
+#--genemodel=complete # Predict only genes with a start and stop codon \
+#--alternatives-from-sampling=true # Predict alternative isoforms based on probabilistic sampling \
+#--noInFrameStop=true # Do not predict genes with in-frame stop codons that span introns \
+#--stopCodonExcludedFromCDS=false # Do not exclude the stop codon from the CDS sequence: This is required to produce valid gff files \
+#--gff3=true # Output in gff3 format \
+#--cds=true --codingseq=true --protein=true # Also output cds, codingseq and protein \
+#--species=chaetomium_globosum # Use parameter files from this species (which are contained within the Augustus install) \
+# assembly/contigs.fa # Predict on this fasta file
+
+```
+
+OK, let's run augustus. __Note that it takes a long time and gives no indication of progress__.
+
+OPTION 1: Run augustus by running:
+```
+cd $DNAWORKING
+bash $DNASCRIPTS/Annotation.sh
+```
+OPTION 1: Run augustus by entering:
+```
 ## Using the gene prediction program augustus
 mkdir -p annotation;
 
