@@ -103,4 +103,3 @@ We can run the bundled script `getAnnoFasta.pl` to extract these into fasta form
 ls annotation
 ```
 You'll see both the amino acid and coding sequence have been extracted as fasta files.
-```
