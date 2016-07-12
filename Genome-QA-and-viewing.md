@@ -54,3 +54,20 @@ Contact GitHub API Training Shop Blog About
 © 2016 GitHub, Inc. Terms Privacy Security Status Help
 
 ```
+---
+
+Run REAPR. Initially it's a good idea to run `reapr facheck` to ensure your genome has no gene names that will cause problems:
+
+```
+reapr facheck assembly/contigs.fa
+```
+
+REAPR uses a BAM file of mapped reads, which we have. However REAPR can run the mapping step for you. We need to merge our mapped BAM files into a single file:
+```
+samtools merge $DNAWORKING/mapping/merged.bam $DNAWORKING/mapping/PE310.bam $DNAWORKING/mapping/MP2000.bam $DNAWORKING/mapping/MP5000.bam
+```
+
+```
+mkdir $DNAWORKING/reapr
+reapr pipeline assembly/contigs.fa mapping/
+
