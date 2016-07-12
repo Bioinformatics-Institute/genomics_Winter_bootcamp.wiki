@@ -48,4 +48,4 @@ We can see that dynamictrim keeps the files compressed (useful). We also see som
 gnome-open lengthsorted
 
 ```
-
+We can see that lengthsort has also kept the files compressed, sorting into paired and unpaired `fastq.gz` files. We also see histograms of the number of reads discarded because they had no pair or were too short.
