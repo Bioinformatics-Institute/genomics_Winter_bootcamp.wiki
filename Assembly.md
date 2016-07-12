@@ -51,6 +51,14 @@ Read type options:
 ```
 Possible library type. When using PacBio or Illumina long reads, they could be included as a `-long` library. However, in many cases long reads are assembled into contigs as part of the service. Assembled reads could be included as a `-reference` library, but this depends on the genome and the completeness of the long read assembly, and would need to be carefully assessed.
 
+---
+OPTION 1: Run velvet by running:
+```
+cd $DNAWORKING
+bash $DNASCRIPTS/Assembly.sh
+```
+---
+OPTION 2: Run velvet by entering:
 ```
 velveth # Call the program velveth \
 assembly # output to a directory called assembly \
