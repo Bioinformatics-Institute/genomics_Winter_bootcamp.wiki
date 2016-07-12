@@ -4,6 +4,7 @@ Let's assess the quality of our sequencing data. We will use two common assessme
 OPTIONAL: run the SolexaQA++ analysis by running:
 
 ```
+cd $DNAWORKING
 bash $DNASCRIPTS/Assessment.sh
 
 ```
