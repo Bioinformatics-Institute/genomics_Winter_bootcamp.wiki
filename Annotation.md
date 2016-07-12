@@ -29,6 +29,10 @@ HS08198	AGRIPPA	intron	2000	2000	0	+	.	group=ref|NP_000597.1;source=E
 HS08198	AGRIPPA	ass	757	757	1.4e-52	+	.	group=ref|NP_000597.1;source=E```
 
 ```
+We can see that hints are expected in the General Feature Format or gff. We'll also be producing output in gff format, so let's examine the format for a moment. It's described well [here](https://en.wikipedia.org/wiki/General_feature_format).
+
+There are a number of ways to go from RNASeq data or protein data to a hints file, some detailed [here](http://augustus.gobics.de/binaries/readme.rnaseq.html), and the process has been more automated in recent years.
+
 OK, let's run augustus. Let's examine the options we will run before running:
 
 ```
