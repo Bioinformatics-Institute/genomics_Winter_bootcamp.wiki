@@ -92,3 +92,15 @@ NODE_1_length_63490_cov_42.979225       AUGUSTUS        start_codon     3515    
 ```
 ..are part of the gff record.
 - This is the record for a single gene. How many exons does it have?
+- Are there alternative transcripts? Can you find a predicted gene with alternative transcripts?
+
+You'll also notice that the DNA and protein sequence are included, not as part of the gff format, but behind comments.
+We can run the bundled script `getAnnoFasta.pl` to extract these into fasta format.
+
+```
+/home/user/augustus-3.2.2/scripts/getAnnoFasta.pl annotation/Vp_augustus.gff3
+
+ls annotation
+```
+You'll see both the amino acid and coding sequence have been extracted as fasta files.
+```
