@@ -1,4 +1,4 @@
-### Welcome to the Genome assembly, annotation & visualisation 
+### Welcome to Genome assembly, annotation & visualisation 
 
 ***
 
