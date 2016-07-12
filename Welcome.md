@@ -16,7 +16,7 @@ You will be given a file called `WBC.ova`. Double-clicking on this file will ope
 
 A new window will open; this is your new virtual machine starting up. There may be some popups about mouse integration and keyboard keys, you can remove these. You'll then see a login screen; please login. You should see a desktop with two folders, genomics_working and transcriptomics_working. 
 
-![Desktop](https://github.com/Bioinformatics-Institute/genomics_WBC/blob/master/pics/Ubuntudesktop.png)
+![Desktop](https://github.com/Bioinformatics-Institute/genomics_Winter_bootcamp/blob/master/pics/Ubuntudesktop.png)
 
 You're ready!
 
