@@ -1,5 +1,5 @@
 #Table of Contents
-<ol start="0">
+<ol start="1">
   <li><strong>Genomics @ WBC</strong></li>
   <ol start="i">
     <li>[[Welcome|Welcome]]</li>
@@ -11,7 +11,7 @@
     <li>[[Genome QA and viewing | Genome QA and viewing]]</li>
   </ol>
   <li><strong>Appendix</strong></li>
-  <ol start="i">  
+  <ol start="2">  
     <li>[[Abbreviations|Abbreviations]]</li>
     <li>[[Practical Exercise Solutions|Solutions]]</li>
     <li>[[Proposed Improvements|Proposed-Improvements]]</li>
