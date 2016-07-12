@@ -11,7 +11,8 @@ SolexaQA++ dynamictrim raw/*.fastq.gz -d trimmed;
 ## Sort into properly paired reads above 25bp
 # Makes the output directory
 mkdir -p lengthsorted;
-# We will use a loop to iterate over 3 pairs of reads, since SolexaQA++ lengthsort requires both paired reads as input
+# We will use a loop to iterate over 3 pairs of reads,
+# since SolexaQA++ lengthsort requires both paired reads as input
 
 for var in PE310 MP2000 MP5000; do
 
