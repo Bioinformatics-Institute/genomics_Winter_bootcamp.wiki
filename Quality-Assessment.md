@@ -17,6 +17,7 @@ fastq --help
 ```
 
 It's a good idea to refer back to these if you get lost. Remember to pipe outputs to less (` |less `) if the output scrolls past too fast.
+
 ---
 OPTION 1: run the SolexaQA++ analysis by running:
 
