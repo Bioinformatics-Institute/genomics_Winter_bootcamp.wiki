@@ -1,3 +1,19 @@
+We are using data from the assembly of _Venturia_ _pirina_, a fungal pathogen of Pear.
+
+[Apple scab](https://github.com/Bioinformatics-Institute/genomics_WBC/blob/master/pics/scab.jpeg)
+
+The assembly was done by me and Dr. Kim Plummer at La Trobe University.
+
+# What type of sequencing data are we using?
+
+The data is all from the Illumina platform, although we will highlight how you would use PacBio or other long reads in this process. There are three separate datasets, from three different rounds of sequencing. 
+
+* Paired-end reads of 75bp in length (representing the vast majority of the reads)
+
+This is the typical type of DNA sequencing library on an Illumina platform. The output is two FASTQ files, representing the left and right reads of a paired-end read, in the following orientation:
+
+----read1---> Insert (~310bp in size) <----read2-----
+
 ```
 ## This script uses the raw data that was used to generate the Vp genome, maps to a subset of the genome (a large 600kb contig) and obtains reads that were properly paired and the primary mapping as left and right read FASTQ files.
 
