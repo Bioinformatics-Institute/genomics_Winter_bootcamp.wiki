@@ -22,13 +22,13 @@ See the [Wikipedia page](https://en.wikipedia.org/wiki/FASTQ_format) for more de
 
 The three sets of sequencing data are:
 
-*Paired-end reads of 75bp in length (representing the vast majority of the reads)
+1. Paired-end reads of 75bp in length (representing the vast majority of the reads)
 
 This is the typical type of DNA sequencing library on an Illumina platform. The output is two FASTQ files, representing the left and right reads of a paired-end read, in the following orientation:
 
 __----read1--->__ Insert (~300bp in size) __<----read2-----__
 
-*Paired-end reads of 75bp in length (representing the vast majority of the reads)
+2. Mate-paired reads (~2000 bp insert) of 50bp in length
 
 This is an atypical type of DNA sequencing library on an Illumina platform, used primarily for genome assemblies. The two reads are separated by an insert of much larger size (in this case 2000bp). This insert is actually removed before sequencing during circularisation, and a smaller DNA fragment is sequenced. The outcome is that the reads end up in a different orientation:
 
@@ -36,7 +36,7 @@ __<----read1---__ Insert (~2000bp in size) __----read2----->__
 
 __However, these reads have been reverse-complemented such that their orientation matches normal paired-end reads, because downstream programs expect this.__
 
-*Mate-paired reads (~5000 bp insert) of 50bp in length
+3. Mate-paired reads (~5000 bp insert) of 50bp in length
 
 Again,  an atypical type of DNA sequencing library on an Illumina platform, used primarily for genome assemblies.  The output is two FASTQ files, representing the left and right reads of a paired-end read, in the following orientation:
 
@@ -49,9 +49,40 @@ MP2000_L.fastq.gz  MP5000_L.fastq.gz  PE310_L.fastq.gz
 MP2000_R.fastq.gz  MP5000_R.fastq.gz  PE310_R.fastq.gz
 ```
 
-When this data was sequenced, we took the reads and mapped them back to the genome, to observe how many paired-end and mate-pair reads were mapping the expected distance apart.
-For the paired-e
+---
+# Optional: Examining the data
 
+When this data was sequenced, we took the reads and mapped them back to the genome, to observe how many paired-end and mate-pair reads were mapping the expected distance apart.
+For the paired-end reads, everything was OK.
+
+![Apple scab](https://github.com/Bioinformatics-Institute/genomics_WBC/blob/master/pics/PE310.png)
+
+We can see that most reads are mapping approx 300bp apart, although there is a distribution. No problem.
+
+However for the mate-paired libraries, we would expect most reads to map approximately 2000 and 5000 bp apart (respectively).
+This is not what we saw:
+
+![Apple scab](https://github.com/Bioinformatics-Institute/genomics_WBC/blob/master/pics/MP2000.png)
+
+The 2000bp MP library does have many reads that are OK, but many that are not.
+
+![Apple scab](https://github.com/Bioinformatics-Institute/genomics_WBC/blob/master/pics/MP5000.png)
+
+The 5000bp MP library has almost no reads mapping at 5000bp apart, a few mapping at approx 3400bp apart, but most reads are mapping as singletons or acting like paired-end reads.
+
+Conclusion: These libraries, although usable, were not well made!
+
+---
+Optional: How was the test data prepared from the larger raw data?
+
+We can't actually assemble a eukaryotic genome in this workshop.. it would be too big. So, the following script, __which you should not run__, shows how the test data was prepared.
+
+In short, we are actually assembling just one large contig of the assembled _V.pirina_ genome.
+1. The original raw reads were mapped to just this one contig
+2. Reads that were not paired or not the primary alignment were excluded
+3. Paired reads were written out of the mapping file into FASTQ files
+
+```
 ## This script uses the raw data that was used to generate the Vp genome, maps to a subset of the genome (a large 600kb contig) and obtains reads that were properly paired and the primary mapping as left and right read FASTQ files.
 
 
