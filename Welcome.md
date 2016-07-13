@@ -112,9 +112,9 @@ There will be many situations where it will be useful to have multiple terminals
 It's important to note that you will always be *inside* a single directory when using the terminal. The default behavior is that when you open a new terminal you start in your own *home* directory (containing files and directories that only you can modify). To see what files and directories are in our home directory, we need to use the [ls][] command. This command lists the contents of a directory. If we run the `ls` command we should see something like:
 
 ```bash
-user@:~$ ls
+user@WBC:~$ ls
 <some large list of stuff>
-user@:~$
+user@WBC:~$
 ```
 
 There are four things that you should note here:
@@ -127,13 +127,12 @@ There are four things that you should note here:
 The `ls` command is used to list the contents of _any_ directory, not necessarily the one that you are currently in. Try the following:
 
 ```bash
-user@:~$ ls Desktop
+user@WBC:~$ ls Desktop
 genomics_working transcriptomics_working
 
 user@:~$ ls /etc/perl
-CPAN  Net  XML
+CPAN  Net
 ```
-
 
 [ls]: http://en.wikipedia.org/wiki/Ls
 [command prompt]: http://en.wikipedia.org/wiki/Command_line_interface
@@ -145,7 +144,7 @@ CPAN  Net  XML
 Looking at directories from within a Unix terminal can often seem confusing. But bear in mind that these directories are exactly the same type of folders that you can see if you use any graphical file browser. From the *root* level (`/`) there are usually a dozen or so directories. You can treat the root directory like any other, e.g. you can list its contents:
 
 ```bash
-user@:~$ ls /
+user@WBC:~$ ls /
 bin   dev   initrd.img      lib64       mnt   root  software  tmp  vmlinuz
 boot  etc   initrd.img.old  lost+found  opt   run   srv       usr  vmlinuz.old
 data  home  lib             media       proc  sbin  sys       var
@@ -161,7 +160,7 @@ You might notice some of these names appearing in different colors. Many Unix sy
 There may be many hundreds of directories on any Unix machine, so how do you know which one you are in? The command [pwd][] will Print the [Working Directory][] and that's pretty much all this command does:
 
 ```bash
-user@:~$ pwd
+user@WBC:~$ pwd
 /home/user
 ```
 
@@ -181,10 +180,10 @@ As you learn Unix you will frequently type commands that don't seem to work. Mos
 First we will change directory into the Desktop (note that Unix is always __case specific__.If we want to make a new directory (e.g. to store some work related data), we can use the [mkdir][] command:
 
 ```bash
-user@:~$ cd Desktop
-user@:Desktop:~$ pwd
-user@:Desktop:~$ mkdir Learning_unix
-user@:Desktop:~$ ls
+user@WBC:~$ cd Desktop
+user@WBC:~/Desktop$ pwd
+user@WBC:~/Desktop$ mkdir Learning_unix
+user@WBC:~/Desktop$ ls
 genomics_working  Learning_unix  transcriptomics_working
 ```
 
@@ -197,8 +196,8 @@ genomics_working  Learning_unix  transcriptomics_working
 We are in the home directory on the computer but we want to to work in the new `Learning_unix` directory. To change directories in Unix, we use the [cd][] command:
 
 ```bash
-user@:Desktop:~$ cd Learning_unix
-user@:Desktop/Learning_unix:~$
+user@WBC:~/Desktop$ cd Learning_unix
+user@WBC:~/Desktop/Learning_unix$
 ```
 
 Notice that — on this system — the command prompt has expanded to include our current directory. This doesn't happen by default on all Unix systems, but you should know that you can configure what information appears as part of the command prompt.
@@ -206,13 +205,13 @@ Notice that — on this system — the command prompt has expanded to include ou
 Let's make two new subdirectories and navigate into them:
 
 ```bash
-user@:Desktop/Learning_unix:~$ mkdir Outer_directory
-user@:Desktop/Learning_unix:~$ cd Outer_directory
-user@:Desktop/Learning_unix/Outer_directory:~$
+user@WBC:~/Desktop/Learning_unix$ mkdir Outer_directory
+user@WBC:~/Desktop/Learning_unix$ cd Outer_directory
+user@WBC:~/Desktop/Learning_unix/Outer_directory$
 
-user@:Desktop/Learning_unix/Outer_directory:~$ mkdir Inner_directory
-user@:Desktop/Learning_unix/Outer_directory:~$ cd Inner_directory/
-user@:Desktop/Learning_unix/Outer_directory/Inner_directory:~$
+user@WBC:~/Desktop/Learning_unix/Outer_directory$ mkdir Inner_directory
+user@WBC:~/Desktop/Learning_unix/Outer_directory$ cd Inner_directory/
+user@WBC:~/Desktop/Learning_unix/Outer_directory/Inner_directory$
 ```
 
 Now our command prompt is getting quite long, but it reveals that we are four levels beneath the home directory. We created the two directories in separate steps, but it is possible to use the `mkdir` command in way to do this all in one step. 
@@ -236,11 +235,13 @@ Like most Unix commands, `mkdir` supports *command-line options* which let you a
 Let's change directory to the root directory, and then into our home directory
 
 ```bash
-user@:Desktop/Learning_unix/Outer_directory/Inner_directory:~$ cd /
-user@:/$ cd home
-user@:/home$ cd user
-user@:/home/user
+user@WBC:~/Desktop/Learning_unix/Outer_directory/Inner_directory$ cd /
+user@WBC:/$ cd home
+user@WBC:/home$ cd user
+user@WBC:~$
 ```
+
+You are back in /home/user, but Unix uses `~` as a shortcut for /home/user.
 
 In this case, we may as well have just changed directory in one go:
 ```bash
@@ -270,7 +271,8 @@ cd
 Frequently, you will find that you want to go 'upwards' one level in the directory hierarchy. Two dots `..` are used in Unix to refer to the _parent_ directory of wherever you are. Every directory has a parent except the root level of the computer. Let's go into the `Learning_unix` directory and then navigate up two levels:
 
 ```bash
-ubuntu@:~$ cd Desktop/Learning_unix/
+user@WBC:/home$ cd
+user@WBC:~$ cd Desktop/Learning_unix/
 ubuntu@:~/Desktop/Learning_unix$ cd ..
 ubuntu@:~/Desktop$ cd ..
 ubuntu@:~$
