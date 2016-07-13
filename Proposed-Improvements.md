@@ -1,3 +1,1 @@
-#Proposed improvements
-
-More cookies
+1. More cookies
