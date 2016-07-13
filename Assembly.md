@@ -60,23 +60,23 @@ bash $DNASCRIPTS/Assembly.sh
 ---
 OPTION 2: Run velvet by entering:
 ```
-velveth # Call the program velveth \
-assembly # output to a directory called assembly \
-31 # Use a k-mer size of 31 \
--shortPaired -fastq -separate # Library 1 has these characteristics \
-trimmed/PE310_L.fastq.trimmed.gz trimmed/PE310_R.fastq.trimmed.gz # Left and right reads for library 1 \
--shortPaired2 -fastq -separate # Library 2 has these characteristics \
-trimmed/MP2000_L.fastq.trimmed.gz trimmed/MP2000_R.fastq.trimmed.gz # Left and right reads for library 2 \
--shortPaired3 -fastq -separate # Library 3 has these characteristics \
-trimmed/MP5000_L.fastq.trimmed.gz trimmed/MP5000_R.fastq.trimmed.gz # Left and right reads for library 3 ;
+velveth \
+assembly \
+31 \
+-shortPaired -fastq -separate \
+trimmed/PE310_L.fastq.trimmed.gz trimmed/PE310_R.fastq.trimmed.gz \
+-shortPaired2 -fastq -separate \
+trimmed/MP2000_L.fastq.trimmed.gz trimmed/MP2000_R.fastq.trimmed.gz \
+-shortPaired3 -fastq -separate \
+trimmed/MP5000_L.fastq.trimmed.gz trimmed/MP5000_R.fastq.trimmed.gz  ;
 
-velvetg # Call the program velvetg \
-assembly #  velvetg expects the output of velveth to be in this directory \
--ins_length 319 # Expected insert size for library 1 \
--ins_length2 2300 # Expected insert size for library 2 \
--ins_length3 3400 # Expected insert size for library 3 \
--exp_cov auto # velvet will estimate the expected coverage \
--cov_cutoff auto # velvet will set a coverage cutoff \;
+velvetg \
+assembly \
+-ins_length 319 \
+-ins_length2 2300 \
+-ins_length3 3400 \
+-exp_cov auto \
+-cov_cutoff auto \;
 
 ```
 Let's explain these options.. __don't run this code__.
