@@ -273,9 +273,9 @@ Frequently, you will find that you want to go 'upwards' one level in the directo
 ```bash
 user@WBC:/home$ cd
 user@WBC:~$ cd Desktop/Learning_unix/
-ubuntu@:~/Desktop/Learning_unix$ cd ..
-ubuntu@:~/Desktop$ cd ..
-ubuntu@:~$
+user@WBC:~/Desktop/Learning_unix$ cd ..
+user@WBC:~/Desktop$ cd ..
+user@WBC:~$
 ```
 
 What if you wanted to navigate up _two_ levels in the file system in one go? It's very simple, just use two sets of the `..` operator, separated by a forward slash:
