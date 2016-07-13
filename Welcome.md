@@ -26,13 +26,13 @@ You're ready!
 
 You're in a heavily modified version of Ubuntu 16.04 LTS. A lot of pre-installation has been done, as the focus of this workshop is not installation. The system is set up to mimic the kind of high-performance computing environment you would tend to do this work on. There are a number of preset variables.
 ```
-$DNAWORKING # Your working directory on the desktop
-$DNASCRIPTS # Where scripts are kept.. don't modify or go here!
-$DNARAW # Where raw data is kept.. don't modify or go here!
+$RNAWORKING # Your working directory on the desktop
+$RNASCRIPTS # Where scripts are kept.. don't modify or go here!
+$RNARAW # Where raw data is kept.. don't modify or go here!
 ```
-All work in this workshop will take place in `$DNAWORKING`. If you ever get lost, you should always be in `$DNAWORKING`, and can get back by entering:
+All work in this workshop will take place in `$RNAWORKING`. If you ever get lost, you should always be in `$RNAWORKING`, and can get back by entering:
 ```
-cd $DNAWORKING
+cd $RNAWORKING
 ```
 
 
@@ -120,7 +120,7 @@ user@:~$
 There are four things that you should note here:
 
 1. You will probably see different output to what is shown here, it depends on your computer setup. Don't worry about that for now. 
-2. The `ubuntu@:~$` text that you see is the Unix [command prompt][]. In this case, it contains a user name ('ubuntu') and the name of the current directory ('~', more on that later). Note that the command prompt might not look the same on different Unix systems. In this case, the `$` sign marks the end of the prompt. 
+2. The `user@:~$` text that you see is the Unix [command prompt][]. In this case, it contains a user name ('ubuntu') and the name of the current directory ('~', more on that later). Note that the command prompt might not look the same on different Unix systems. In this case, the `$` sign marks the end of the prompt. 
 3. The output of the `ls` command lists directories and files. We'll learn how to tell them apart later on. These directories were created as part of the installation of the programs for this course.
 4. After the `ls` command finishes it produces a new command prompt, ready for you to type your next command.
 
