@@ -76,7 +76,7 @@ assembly \
 -ins_length2 2300 \
 -ins_length3 3400 \
 -exp_cov auto \
--cov_cutoff auto \;
+-cov_cutoff auto
 
 ```
 Let's explain these options.. __don't run this code__.
