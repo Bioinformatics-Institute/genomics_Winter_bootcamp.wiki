@@ -37,7 +37,7 @@ cd $DNAWORKING
 
 
 # Command-line Bootcamp
-
+**Adapted by : Dan Jones, UoA <br>
 **Adapted by : Jason Walker, McDonnell Genome Institute**<br>
 **Original author : Keith Bradnam, UC Davis Genome Center**<br>
 **Version 1.03 --- 2016-06-15**<br>
@@ -89,7 +89,7 @@ The lessons from this point onwards will assume very little apart from the follo
 2. You know how to launch a terminal program on that system
 3. You have a home directory where you can create/edit new files 
 
-In the following documentation, we will also assume that the logged in user has a username 'ubuntu' and the home directory is located at `/home/ubuntu`.
+In the following documentation, we will also assume that the logged in user has a username 'user' and the home directory is located at `/home/user`.
 
 ---
 
@@ -112,25 +112,25 @@ There will be many situations where it will be useful to have multiple terminals
 It's important to note that you will always be *inside* a single directory when using the terminal. The default behavior is that when you open a new terminal you start in your own *home* directory (containing files and directories that only you can modify). To see what files and directories are in our home directory, we need to use the [ls][] command. This command lists the contents of a directory. If we run the `ls` command we should see something like:
 
 ```bash
-ubuntu@:~$ ls
-command_line_course  linux_bootcamp
-ubuntu@:~$
+user@:~$ ls
+<some large list of stuff>
+user@:~$
 ```
 
 There are four things that you should note here:
 
 1. You will probably see different output to what is shown here, it depends on your computer setup. Don't worry about that for now. 
 2. The `ubuntu@:~$` text that you see is the Unix [command prompt][]. In this case, it contains a user name ('ubuntu') and the name of the current directory ('~', more on that later). Note that the command prompt might not look the same on different Unix systems. In this case, the `$` sign marks the end of the prompt. 
-3. The output of the `ls` command lists two things. In this case, they are both directories, but they could also be files. We'll learn how to tell them apart later on. These directories were created as part of a specific course that used this bootcamp material. You will therefore probably see something very different on your own computer.
+3. The output of the `ls` command lists directories and files. We'll learn how to tell them apart later on. These directories were created as part of the installation of the programs for this course.
 4. After the `ls` command finishes it produces a new command prompt, ready for you to type your next command.
 
 The `ls` command is used to list the contents of _any_ directory, not necessarily the one that you are currently in. Try the following:
 
 ```bash
-ubuntu@:~$ ls /data
-bioinfo.course.data  command_line_course  galaxy  lost+found  refs
+user@:~$ ls Desktop
+genomics_working transcriptomics_working
 
-ubuntu@:~$ ls /etc/perl
+user@:~$ ls /etc/perl
 CPAN  Net  XML
 ```
 
@@ -145,7 +145,7 @@ CPAN  Net  XML
 Looking at directories from within a Unix terminal can often seem confusing. But bear in mind that these directories are exactly the same type of folders that you can see if you use any graphical file browser. From the *root* level (`/`) there are usually a dozen or so directories. You can treat the root directory like any other, e.g. you can list its contents:
 
 ```bash
-ubuntu@:~$ ls /
+user@:~$ ls /
 bin   dev   initrd.img      lib64       mnt   root  software  tmp  vmlinuz
 boot  etc   initrd.img.old  lost+found  opt   run   srv       usr  vmlinuz.old
 data  home  lib             media       proc  sbin  sys       var
@@ -161,8 +161,8 @@ You might notice some of these names appearing in different colors. Many Unix sy
 There may be many hundreds of directories on any Unix machine, so how do you know which one you are in? The command [pwd][] will Print the [Working Directory][] and that's pretty much all this command does:
 
 ```bash
-ubuntu@:~$ pwd
-/home/ubuntu
+user@:~$ pwd
+/home/user
 ```
 
 When you log in to a Unix computer, you are typically placed into your _home_ directory. In this example, after we log in, we are placed in a directory called 'ubuntu' which itself is a *subdirectory* of another directory called 'home'. Conversely, 'users' is the *parent* directory of 'clmuser'. The first forward slash that appears in a list of directory names always refers to the top level directory of the file system (known as the [root directory][]). The remaining forward slash (between 'home' and 'ubuntu') delimits the various parts of the directory hierarchy. If you ever get 'lost' in Unix, remember the `pwd` command.
@@ -176,14 +176,16 @@ As you learn Unix you will frequently type commands that don't seem to work. Mos
 ---
 
 
-## 5: Making new directories ##
+## 5: Changing directory and Making new directories ##
 
-If we want to make a new directory (e.g. to store some work related data), we can use the [mkdir][] command:
+First we will change directory into the Desktop (note that Unix is always __case specific__.If we want to make a new directory (e.g. to store some work related data), we can use the [mkdir][] command:
 
 ```bash
-ubuntu@:~$ mkdir Learning_unix
-ubuntu@:~$ ls
-command_line_course  Learning_unix  linux_bootcamp
+user@:~$ cd Desktop
+user@:Desktop:~$ pwd
+user@:Desktop:~$ mkdir Learning_unix
+user@:Desktop:~$ ls
+genomics_working  Learning_unix  transcriptomics_working
 ```
 
 [mkdir]: http://en.wikipedia.org/wiki/Tilde#Directories_and_URLs
@@ -195,8 +197,8 @@ command_line_course  Learning_unix  linux_bootcamp
 We are in the home directory on the computer but we want to to work in the new `Learning_unix` directory. To change directories in Unix, we use the [cd][] command:
 
 ```bash
-cd Learning_unix
-ubuntu@:~/Learning_unix$
+user@:Desktop:~$ cd Learning_unix
+user@:Desktop/Learning_unix:~$
 ```
 
 Notice that — on this system — the command prompt has expanded to include our current directory. This doesn't happen by default on all Unix systems, but you should know that you can configure what information appears as part of the command prompt.
@@ -204,21 +206,21 @@ Notice that — on this system — the command prompt has expanded to include ou
 Let's make two new subdirectories and navigate into them:
 
 ```bash
-ubuntu@:~/Learning_unix$ mkdir Outer_directory
-ubuntu@:~/Learning_unix$ cd Outer_directory
-ubuntu@:~/Learning_unix/Outer_directory$
+user@:Desktop/Learning_unix:~$ mkdir Outer_directory
+user@:Desktop/Learning_unix:~$ cd Outer_directory
+user@:Desktop/Learning_unix/Outer_directory:~$
 
-ubuntu@:~/Learning_unix/Outer_directory$ mkdir Inner_directory
-ubuntu@:~/Learning_unix/Outer_directory$ cd Inner_directory/
-ubuntu@:~/Learning_unix/Outer_directory/Inner_directory$
+user@:Desktop/Learning_unix/Outer_directory:~$ mkdir Inner_directory
+user@:Desktop/Learning_unix/Outer_directory:~$ cd Inner_directory/
+user@:Desktop/Learning_unix/Outer_directory/Inner_directory:~$
 ```
 
-Now our command prompt is getting quite long, but it reveals that we are three levels beneath the home directory. We created the two directories in separate steps, but it is possible to use the `mkdir` command in way to do this all in one step. 
+Now our command prompt is getting quite long, but it reveals that we are four levels beneath the home directory. We created the two directories in separate steps, but it is possible to use the `mkdir` command in way to do this all in one step. 
 
 Like most Unix commands, `mkdir` supports *command-line options* which let you alter its behavior and functionality. Command-like options are — as the name suggests — optional arguments that are placed after the command name. They often take the form of single letters (following a dash). If we had used the `-p` option of the `mkdir` command we could have done this in one step. E.g.
 
 ```bash
-mkdir -p Outer_directory/Inner_directory
+# mkdir -p Outer_directory/Inner_directory
 ```
 
 ***Note the spaces either side the `-p`!***
@@ -234,22 +236,22 @@ mkdir -p Outer_directory/Inner_directory
 Let's change directory to the root directory, and then into our home directory
 
 ```bash
-ubuntu@:~/Learning_unix/Outer_directory/Inner_directory$ cd /
-ubuntu@:/$ cd home
-ubuntu@:/home$ cd ubuntu
-ubuntu@:~$
+user@:Desktop/Learning_unix/Outer_directory/Inner_directory:~$ cd /
+user@:/$ cd home
+user@:/home$ cd user
+user@:/home/user
 ```
 
 In this case, we may as well have just changed directory in one go:
 ```bash
-cd /home/ubuntu/
+cd /home/user/
 ```
 
 The leading `/` is incredibly important. The following two commands are very different:
 
 ```bash
-cd /home/ubuntu/
-cd home/ubuntu/
+cd /home/user/
+cd home/user/
 ```
 
 The first command says go the `unbuntu` directory that is beneath the `home` directory that is at the top level (the root) of the file system. There can only be one `/home/ubuntu` directory on any Unix system. 
@@ -257,8 +259,10 @@ The first command says go the `unbuntu` directory that is beneath the `home` dir
 The second command says go to the `unbuntu` directory that is beneath the `home` directory that is located wherever I am right now. There can potentially be many `home/ubuntu` directories on a Unix system (though this is unlikely).
 
 Learn and understand the difference between these two commands.
-
-
+You can also always go straight back to your home directory with:
+```
+cd
+```
 ---
 
 ## 8: Navigating upwards in the Unix filesystem ##
@@ -266,10 +270,10 @@ Learn and understand the difference between these two commands.
 Frequently, you will find that you want to go 'upwards' one level in the directory hierarchy. Two dots `..` are used in Unix to refer to the _parent_ directory of wherever you are. Every directory has a parent except the root level of the computer. Let's go into the `Learning_unix` directory and then navigate up two levels:
 
 ```bash
-ubuntu@:~$ cd Learning_unix/
-ubuntu@:~/Learning_unix$ cd ..
-ubuntu@:~$ cd ..
-ubuntu@:/home$
+ubuntu@:~$ cd Desktop/Learning_unix/
+ubuntu@:~/Desktop/Learning_unix$ cd ..
+ubuntu@:~/Desktop$ cd ..
+ubuntu@:~$
 ```
 
 What if you wanted to navigate up _two_ levels in the file system in one go? It's very simple, just use two sets of the `..` operator, separated by a forward slash:
@@ -279,7 +283,9 @@ cd ../..
 ```
 
 --- 
-    
+## WBC TUTORIAL ENDS HERE
+
+   
 ## 9: Absolute and relative paths ##
 
 Using `cd ..` allows us to change directory _relative_ to where we are now. You can also always change to a directory based on its _absolute_ location. E.g. if you are working in the `/home/ubuntu/Learning_unix` directory and you then want to change to the `/tmp` directory, then you could do either of the following:
